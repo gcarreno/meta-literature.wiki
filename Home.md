@@ -4,7 +4,7 @@
 
 It's a set of rules, not unlike any other meta language like HTML, XML or Markdown.
 
-It describes a finite set of literature wrappers. More specifically: books, articles and, probably, white papers if I deem it a seperate entity from article.
+It describes a finite set of literature wrappers. More specifically: books, articles and, probably, white papers if I deem it a separate entity from article.
 
 It will have a companion GUI application that will facilitate the creation of the content.
 
@@ -14,8 +14,8 @@ A text editor, nor a complete replacement of an office word processing applicati
 
 ###Definition
 
-You can find the definition of this meta language [here](Definition.md).
+You can find the definition of this meta language [here](Definition).
 
 ###Documentation
 
-You can find some additional documention [here](Documentation.md).
+You can find some additional documentation [here](Documentation).
